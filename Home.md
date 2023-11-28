@@ -8,6 +8,6 @@
  - [Server Message Protocol](message_protocol)
  - [Crazy Server APP Storyboard](Storyboard)
 
-[![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://youtu.be/vt5fpE0bzSY)
+[![Watch the video](https://i.imgur.com/cxouI2m.png)](https://youtu.be/vt5fpE0bzSY)
 
 ***
